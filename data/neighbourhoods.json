@@ -1,0 +1,82 @@
+[
+  {
+    "locality": "Whitefield",
+    "city": "Bengaluru",
+    "school_rating": 8.2,
+    "crime_index": 22,
+    "amenities_score": 7.8,
+    "noise_level": 5.5,
+    "green_cover_score": 6.5,
+    "summary": "IT corridor hub with tech parks, malls, and international schools. Well-connected via Outer Ring Road but traffic peaks during rush hour."
+  },
+  {
+    "locality": "Koramangala",
+    "city": "Bengaluru",
+    "school_rating": 8.5,
+    "crime_index": 28,
+    "amenities_score": 9.0,
+    "noise_level": 7.0,
+    "green_cover_score": 5.5,
+    "summary": "Vibrant central neighbourhood popular with young professionals. Excellent cafes, restaurants, and startup offices; premium pricing."
+  },
+  {
+    "locality": "Indiranagar",
+    "city": "Bengaluru",
+    "school_rating": 8.8,
+    "crime_index": 25,
+    "amenities_score": 9.2,
+    "noise_level": 6.8,
+    "green_cover_score": 6.0,
+    "summary": "Upscale residential and commercial area with metro access. Strong dining scene and reputed schools; among the priciest pockets."
+  },
+  {
+    "locality": "Electronic City",
+    "city": "Bengaluru",
+    "school_rating": 7.0,
+    "crime_index": 18,
+    "amenities_score": 6.5,
+    "noise_level": 4.0,
+    "green_cover_score": 7.0,
+    "summary": "Large IT hub in south Bengaluru with relatively affordable housing. Quieter than central areas; NICE Road improves connectivity."
+  },
+  {
+    "locality": "HSR Layout",
+    "city": "Bengaluru",
+    "school_rating": 8.0,
+    "crime_index": 24,
+    "amenities_score": 8.5,
+    "noise_level": 5.0,
+    "green_cover_score": 7.2,
+    "summary": "Planned layout favoured by families and IT workers. Good parks, cafes on 27th Main, and proximity to Koramangala."
+  },
+  {
+    "locality": "Marathahalli",
+    "city": "Bengaluru",
+    "school_rating": 7.5,
+    "crime_index": 30,
+    "amenities_score": 7.0,
+    "noise_level": 6.5,
+    "green_cover_score": 5.8,
+    "summary": "Busy junction area bridging east Bengaluru. Affordable mid-segment apartments; ORR access but congested."
+  },
+  {
+    "locality": "JP Nagar",
+    "city": "Bengaluru",
+    "school_rating": 8.3,
+    "crime_index": 20,
+    "amenities_score": 8.0,
+    "noise_level": 4.5,
+    "green_cover_score": 8.0,
+    "summary": "Established south Bengaluru locality with tree-lined avenues. Family-friendly, good schools, and metro on the Purple Line."
+  },
+  {
+    "locality": "Hebbal",
+    "city": "Bengaluru",
+    "school_rating": 7.8,
+    "crime_index": 22,
+    "amenities_score": 7.5,
+    "noise_level": 4.8,
+    "green_cover_score": 8.5,
+    "summary": "North Bengaluru gateway with lake views and airport proximity. Growing commercial activity; quieter residential pockets available."
+  }
+]

@@ -1,0 +1,1594 @@
+[
+  {
+    "property_id": "BLR-001",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 108.4
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 108.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 108.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 109.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 110.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 108.4
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-002",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 163.2
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 164.2
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 164.7
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 165.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 166.0
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 166.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 167.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 163.2
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-003",
+    "points": [
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 141.1
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 140.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 141.4
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 141.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 141.1
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-004",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 100.2
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 100.4
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 101.1
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 101.0
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 101.8
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 101.7
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 100.2
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-005",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 78.8
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 78.2
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 77.4
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 75.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 74.3
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 73.6
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 78.8
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-006",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 94.9
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 94.4
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 93.9
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 93.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 93.5
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 93.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 93.2
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 94.9
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-007",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 100.1
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 100.0
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 100.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 100.1
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-008",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 207.4
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 208.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 209.0
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 207.4
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-009",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 250
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 250.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 252.0
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 252.7
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 253.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 250
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-010",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 244.6
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 244.4
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 244.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 244.6
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-011",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 137.2
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 136.7
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 136.6
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 136.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 136.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 137.2
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-012",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 102.3
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 100.9
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 99.8
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 98.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 97.2
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 95.7
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 94.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 102.3
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-013",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 104.3
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 104.6
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 105.2
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 106.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 106.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 104.3
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-014",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 109.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 109.9
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 109.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 109.8
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-015",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 127.7
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 127.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 126.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 126.0
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 125.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 127.7
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-016",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 250
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 249.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 248.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 250
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-017",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 103.8
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 103.3
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 102.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 102.0
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 101.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 100.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 103.8
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-018",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 116.2
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 116.6
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 117.1
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 117.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 119.0
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 119.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 116.2
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-019",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 250
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 250.5
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 250.6
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 251.4
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 251.7
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 252.1
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 250
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-020",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 123.5
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 123.5
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 123.2
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 123.1
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 122.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 122.3
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 122.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 123.5
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-021",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 250
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 250.8
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 252.0
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 252.3
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 253.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 254.0
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 250
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-022",
+    "points": [
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 81.2
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 80.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 80.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 80.6
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 81.2
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-023",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 62.9
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 62.6
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 61.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 61.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 61.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 61.6
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 62.9
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-024",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 53.6
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 52.6
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 51.2
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 50.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 49.7
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 53.6
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-025",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 43.5
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 42.9
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 41.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 41.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 41.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 40.6
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 43.5
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-026",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 118.0
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 117.1
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 116.8
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 116.7
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 115.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 115.8
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 114.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 118.0
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-027",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 35
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 35.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 36.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 37.9
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 38.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 35
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-028",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 71.9
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 70.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 69.7
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 68.7
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 67.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 71.9
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-029",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 132.6
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 131.5
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 130.3
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 129.2
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 128.6
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 127.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 127.2
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 132.6
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-030",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 194.4
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 193.9
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 194.3
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 194.7
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 194.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 194.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 194.4
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-031",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 85.7
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 85.6
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 85.8
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 85.8
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 85.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 85.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 86.0
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 85.7
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-032",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 125.7
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 125.8
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 126.2
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 126.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 126.6
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 126.8
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 127.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 125.7
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-033",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 78.0
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 78.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 79.3
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 80.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 80.7
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 78.0
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-034",
+    "points": [
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 88.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 88.3
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 88.4
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 88.7
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 88.5
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-035",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 83.3
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 83.3
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 83.6
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 84.1
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 84.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 85.2
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 83.3
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-036",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 130.3
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 130.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 130.8
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 130.3
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-037",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 84.0
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 84.2
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 84.4
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 85.3
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 85.2
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 85.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 85.8
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 84.0
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-038",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 95.3
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 96.3
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 97.4
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 98.0
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 99.1
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 95.3
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-039",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 137.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 138.1
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 138.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 137.9
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-040",
+    "points": [
+      {
+        "date": "2025-12-03",
+        "price_lakhs": 53.4
+      },
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 53.5
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 53.0
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 53.2
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 53.4
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 53.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 53.0
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 53.4
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-041",
+    "points": [
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 94.7
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 95.7
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 96.8
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 97.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 94.7
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-042",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 113.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 113.1
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 112.2
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 113.8
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-043",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 128.5
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 128.1
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 127.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 127.7
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 127.3
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 128.5
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-044",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 91.2
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 90.6
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 90.0
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 88.5
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 87.1
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 91.2
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-045",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 90.0
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 88.9
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 88.5
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 87.4
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 86.8
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 85.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 90.0
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-046",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 93.1
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 92.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 91.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 93.1
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-047",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 68.8
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 69.6
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 70.5
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 71.8
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 72.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 68.8
+      }
+    ],
+    "trend": "falling"
+  },
+  {
+    "property_id": "BLR-048",
+    "points": [
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 73.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 73.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 73.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 72.5
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 73.9
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-049",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 57.3
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 57.1
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 56.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 56.4
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 56.2
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 55.6
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 57.3
+      }
+    ],
+    "trend": "stable"
+  },
+  {
+    "property_id": "BLR-050",
+    "points": [
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 113.2
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 112.9
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 112.7
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 112.6
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 112.7
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 113.2
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-051",
+    "points": [
+      {
+        "date": "2026-01-02",
+        "price_lakhs": 108.2
+      },
+      {
+        "date": "2026-02-01",
+        "price_lakhs": 107.8
+      },
+      {
+        "date": "2026-03-03",
+        "price_lakhs": 107.0
+      },
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 105.9
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 105.7
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 104.9
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 108.2
+      }
+    ],
+    "trend": "rising"
+  },
+  {
+    "property_id": "BLR-052",
+    "points": [
+      {
+        "date": "2026-04-02",
+        "price_lakhs": 125.8
+      },
+      {
+        "date": "2026-05-02",
+        "price_lakhs": 125.4
+      },
+      {
+        "date": "2026-06-01",
+        "price_lakhs": 125.4
+      },
+      {
+        "date": "2026-07-01",
+        "price_lakhs": 125.8
+      }
+    ],
+    "trend": "stable"
+  }
+]
