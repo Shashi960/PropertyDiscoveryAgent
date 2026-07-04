@@ -47,4 +47,17 @@ def chat_endpoint(request: ChatRequest) -> ChatResponse:
         return chat(request.session_id, request.message)
     except Exception as exc:
         logging.getLogger("property_agent.api").exception("Chat request failed")
-        raise HTTPException(status_code=500, detail=str(exc)) from exc
+        error_msg = str(exc)
+        reply = "I encountered an error processing your request."
+        if "429" in error_msg or "Rate limit" in error_msg:
+            reply = "I am currently experiencing high demand and hit a rate limit. Please try again in a few moments."
+        elif "Unknown locality" in error_msg:
+            reply = "I currently support Bengaluru localities only. Please choose a supported locality."
+        
+        return ChatResponse(
+            session_id=request.session_id,
+            reply=reply,
+            shortlist=[],
+            clarifying_question=None,
+            tool_calls_log=[]
+        )

@@ -19,7 +19,7 @@ class LoggingToolNode:
     """Execute tool calls with console logging and structured audit trail."""
 
     def __init__(self, tools: list) -> None:
-        self._tool_node = ToolNode(tools)
+        self._tool_node = ToolNode(tools, handle_tool_errors=True)
         self._tools_by_name = {tool.name: tool for tool in tools}
 
     def invoke(self, state: AgentState) -> dict:
